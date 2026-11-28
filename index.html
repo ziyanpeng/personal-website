@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="个人网站 —— 关于我、我的项目与联系方式" />
+  <title>我的个人网站</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a class="nav-logo" href="#top">✦ <span id="nav-name">你的名字</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">关于</a></li>
+        <li><a href="#skills">技能</a></li>
+        <li><a href="#projects">项目</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+      <button class="theme-toggle" id="theme-toggle" aria-label="切换明暗主题">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 首屏 -->
+    <section class="hero container">
+      <p class="hero-kicker">你好，欢迎来到我的小站 👋</p>
+      <!-- 修改这里：你的名字 -->
+      <h1 class="hero-title">我是<span class="accent" id="hero-name">你的名字</span></h1>
+      <p class="hero-sub">
+        <!-- 修改这里：一句话介绍自己 -->
+        一名热爱技术与创造的开发者，喜欢把想法变成能跑起来的东西。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">看看我的项目</a>
+        <a class="btn btn-ghost" href="#contact">联系我</a>
+      </div>
+      <div class="hero-tags">
+        <span class="tag">🛠 喜欢折腾</span>
+        <span class="tag">☕ 咖啡驱动</span>
+        <span class="tag">🌍 保持好奇</span>
+      </div>
+    </section>
+
+    <!-- 关于 -->
+    <section class="section container" id="about">
+      <h2 class="section-title">关于我</h2>
+      <div class="about-grid">
+        <div class="card about-card">
+          <!-- 修改这里：自我介绍，可以写两三段 -->
+          <p>
+            我是一名开发者 / 学生 / 创作者（改成你自己的身份）。平时喜欢研究新技术，
+            写一些小工具，也享受把一个想法从零做到上线的过程。
+          </p>
+          <p>
+            这个网站托管在 Altare 上，是我动手做的第一个个人主页。
+            之后会在这里持续记录我的项目与想法。
+          </p>
+        </div>
+        <div class="card facts-card">
+          <ul class="facts">
+            <li><span class="fact-label">坐标</span><span>中国 · 城市</span></li>
+            <li><span class="fact-label">方向</span><span>Web 开发 / 后端</span></li>
+            <li><span class="fact-label">状态</span><span>持续学习中</span></li>
+            <li><span class="fact-label">邮箱</span><span><a href="mailto:you@example.com">you@example.com</a></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 技能 -->
+    <section class="section container" id="skills">
+      <h2 class="section-title">技能</h2>
+      <div class="skills-grid">
+        <!-- 修改这里：换成你自己的技能 -->
+        <div class="card skill-card">
+          <div class="skill-emoji">🌐</div>
+          <h3>前端</h3>
+          <p>HTML · CSS · JavaScript · Vue / React</p>
+        </div>
+        <div class="card skill-card">
+          <div class="skill-emoji">⚙️</div>
+          <h3>后端</h3>
+          <p>Node.js · Python · Go · SQL</p>
+        </div>
+        <div class="card skill-card">
+          <div class="skill-emoji">🧰</div>
+          <h3>工具</h3>
+          <p>Git · Docker · Linux · CI/CD</p>
+        </div>
+        <div class="card skill-card">
+          <div class="skill-emoji">✨</div>
+          <h3>其他</h3>
+          <p>写作 · 摄影 · 设计</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 项目 -->
+    <section class="section container" id="projects">
+      <h2 class="section-title">项目</h2>
+      <div class="projects-grid">
+        <!-- 修改这里：换成你自己的项目，链接改成仓库或演示地址 -->
+        <a class="card project-card" href="https://github.com/yourname/project-one" target="_blank" rel="noopener">
+          <div class="project-top">
+            <span class="project-emoji">🚀</span>
+            <span class="project-arrow">↗</span>
+          </div>
+          <h3>项目一</h3>
+          <p>项目简介：一句话说清楚它是什么、解决了什么问题。</p>
+          <div class="project-tags">
+            <span>Node.js</span><span>API</span>
+          </div>
+        </a>
+        <a class="card project-card" href="https://github.com/yourname/project-two" target="_blank" rel="noopener">
+          <div class="project-top">
+            <span class="project-emoji">📱</span>
+            <span class="project-arrow">↗</span>
+          </div>
+          <h3>项目二</h3>
+          <p>项目简介：一句话介绍这个项目的亮点。</p>
+          <div class="project-tags">
+            <span>Vue</span><span>TypeScript</span>
+          </div>
+        </a>
+        <a class="card project-card" href="https://github.com/yourname/project-three" target="_blank" rel="noopener">
+          <div class="project-top">
+            <span class="project-emoji">🤖</span>
+            <span class="project-arrow">↗</span>
+          </div>
+          <h3>项目三</h3>
+          <p>项目简介：一个正在实验中的小玩具。</p>
+          <div class="project-tags">
+            <span>Python</span><span>AI</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 联系 -->
+    <section class="section container" id="contact">
+      <h2 class="section-title">联系我</h2>
+      <div class="card contact-card">
+        <p>有什么想聊的，欢迎随时找我 ✉️</p>
+        <div class="contact-links">
+          <!-- 修改这里：你的联系方式 -->
+          <a class="btn btn-primary" href="mailto:you@example.com">发邮件</a>
+          <a class="btn btn-ghost" href="https://github.com/yourname" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 你的名字 · 由 <a href="https://altare.gg" target="_blank" rel="noopener">Altare</a> 托管</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
