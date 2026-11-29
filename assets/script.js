@@ -1,4 +1,4 @@
-// 主题切换
+// ============ 主题切换 ============
 const toggle = document.getElementById("theme-toggle");
 
 function applyTheme(theme) {
@@ -6,9 +6,7 @@ function applyTheme(theme) {
   toggle.textContent = theme === "light" ? "☀️" : "🌙";
 }
 
-// 记住用户的选择
-const saved = localStorage.getItem("theme");
-applyTheme(saved || "dark");
+applyTheme(localStorage.getItem("theme") || "dark");
 
 toggle.addEventListener("click", () => {
   const next = document.body.classList.contains("light") ? "dark" : "light";
@@ -16,7 +14,7 @@ toggle.addEventListener("click", () => {
   applyTheme(next);
 });
 
-// 卡片滚动入场动画
+// ============ 滚动入场动画 ============
 const observer = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
@@ -29,7 +27,9 @@ const observer = new IntersectionObserver(
   { threshold: 0.12 }
 );
 
-document.querySelectorAll(".card").forEach((card) => {
-  card.classList.add("reveal");
-  observer.observe(card);
-});
+document
+  .querySelectorAll(".card, .hero-badge, .timeline-item")
+  .forEach((el) => {
+    el.classList.add("reveal");
+    observer.observe(el);
+  });
